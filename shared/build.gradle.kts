@@ -8,6 +8,7 @@ plugins {
     alias(libs.plugins.ksp)
     alias(libs.plugins.androidx.room)
     alias(libs.plugins.koin.compiler)
+    alias(libs.plugins.kotlinx.serialization)
 }
 
 kotlin {
