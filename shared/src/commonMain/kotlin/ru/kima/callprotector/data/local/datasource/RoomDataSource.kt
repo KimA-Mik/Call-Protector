@@ -27,4 +27,7 @@ class RoomDataSource(
         numberDao.allNumbers().map { entities ->
             entities.map { it.toModel() }
         }
+
+    override suspend fun findNumber(number: String): PhoneNumber? =
+        numberDao.findNumber(number)?.toModel()
 }
