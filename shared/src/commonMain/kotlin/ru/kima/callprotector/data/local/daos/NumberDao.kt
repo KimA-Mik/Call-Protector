@@ -22,4 +22,7 @@ interface NumberDao {
 
     @Query("SELECT * FROM $NUMBER_TABLE_NAME")
     fun allNumbers(): Flow<List<NumberEntity>>
+
+    @Query("SELECT * FROM $NUMBER_TABLE_NAME WHERE number = :number")
+    suspend fun findNumber(number: String): NumberEntity?
 }

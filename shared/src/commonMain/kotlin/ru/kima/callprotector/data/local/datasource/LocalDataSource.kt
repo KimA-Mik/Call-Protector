@@ -8,4 +8,5 @@ interface LocalDataSource {
     suspend fun updateNumber(number: PhoneNumber): Int
     suspend fun deleteNumber(number: PhoneNumber): Int
     fun allNumbers(): Flow<List<PhoneNumber>>
+    suspend fun findNumber(number: String): PhoneNumber?
 }
